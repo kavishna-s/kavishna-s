@@ -1,101 +1,50 @@
- <div align="center">
-
-# KAVISHNA S
-
-**Computer Science Student · Aspiring AI Developer**
-
-*Building, learning, and exploring the possibilities of technology.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-kavishna--s-171717?style=flat-square&logo=github&logoColor=D8A0AD)](https://github.com/kavishna-s)
-
-</div>
-
----
-
-### ABOUT ME
-
-Hi! I'm **Kavishna**, a Computer Science Engineering student interested in Artificial Intelligence, Machine Learning, and building meaningful software.
-
-I enjoy experimenting with ideas, exploring new technologies, and turning concepts into working projects.
-
-- Currently exploring **Generative AI and Machine Learning**
-- Interested in **AI applications and intelligent systems**
-- Building projects and improving my development skills
-- Always curious about learning something new
-
----
-
-### TECH STACK
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=D8A0AD)
-![Java](https://img.shields.io/badge/Java-171717?style=flat-square&logo=openjdk&logoColor=D8A0AD)
-![HTML](https://img.shields.io/badge/HTML5-171717?style=flat-square&logo=html5&logoColor=D8A0AD)
-
-**AI / Machine Learning**
-
-![LangChain](https://img.shields.io/badge/LangChain-171717?style=flat-square&logo=langchain&logoColor=D8A0AD)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-171717?style=flat-square&logo=huggingface&logoColor=D8A0AD)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-171717?style=flat-square&logoColor=D8A0AD)
-
-**Tools & Technologies**
-
-![Streamlit](https://img.shields.io/badge/Streamlit-171717?style=flat-square&logo=streamlit&logoColor=D8A0AD)
-![Docker](https://img.shields.io/badge/Docker-171717?style=flat-square&logo=docker&logoColor=D8A0AD)
-![Redis](https://img.shields.io/badge/Redis-171717?style=flat-square&logo=redis&logoColor=D8A0AD)
-![Git](https://img.shields.io/badge/Git-171717?style=flat-square&logo=git&logoColor=D8A0AD)
-![GitHub](https://img.shields.io/badge/GitHub-171717?style=flat-square&logo=github&logoColor=D8A0AD)
-
----
-
-### FEATURED PROJECTS
-
-**01. NEXUS-AI**
-
-An AI-powered code explanation tool that helps developers understand code across multiple programming languages.
-
-[View Repository](https://github.com/kavishna-s/NEXUS-AI)
-
-**02. RAVEN**
-
-A development project exploring software and AI applications.
-
-[View Repository](https://github.com/kavishna-s/raven)
-
-**03. CLOSET CRUSH**
-
-A digital wardrobe application designed to help users mix, match, and save outfit combinations.
-
-[View Repository](https://github.com/kavishna-s/closet-crush)
-
----
-
-### CURRENTLY EXPLORING
-
-- Generative AI and Large Language Models
-- Hugging Face ecosystem
-- Machine Learning fundamentals
-- AI-powered application development
-
----
-
-### GITHUB STATISTICS
-
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kavishna-s&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D8A0AD&icon_color=D8A0AD&text_color=E6E6E6" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavishna-s&layout=compact&hide_border=true&bg_color=0D1117&title_color=D8A0AD&text_color=E6E6E6" />
-
+<img src="https://raw.githubusercontent.com/kavishna-s/kavishna-s/main/assets/code-puppy.svg" width="100%" alt="A puppy coding on a laptop"/>
+Kavishna S
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=22&duration=3000&pause=1500&color=D99AA5&center=true&vCenter=true&width=640&height=50&lines=Aspiring+Tech+Student" alt="Aspiring Tech Student" />
+</a>
+<br>
+✦ ✦ ✦
 </div>
-
----
-
+<br>
+Editor's note
+Hi, I'm Kavishna. I build AI-powered tools end to end: scraping and indexing data, retrieving it by meaning, wiring it to an LLM, and shipping it behind a clean interface. I like projects that work in one command and explain themselves.
+Currently exploring Generative AI, RAG pipelines and LLM applications
+Interested in intelligent systems that stay grounded in real sources
+Always shipping, always learning
+<br>
+The lookbook
+Look 01 · RAVEN
+Retrieval-Augmented Vectorized Engine for websites
+A RAG chatbot that crawls a website, indexes it by meaning, and answers only from what it retrieved, with source pages shown under every answer. Repeat questions are served from a Redis cache, and the whole app runs with a single Docker command.
+`Playwright` · `BeautifulSoup` · `LangChain` · `ChromaDB` · `MiniLM embeddings` · `Groq` · `FastAPI` · `GraphQL` · `Streamlit` · `Redis` · `Docker Compose`
+View the repo
+<br>
+Look 02 · Nexus AI
+Multilingual code decoder
+A cyberpunk-themed web app that explains code in Python, Java, JavaScript, C++ and more. It cycles through several free AI models, so if one is busy, the next one answers. Explanations appear with a typewriter effect.
+`Python` · `Flask` · `OpenRouter API` · `HTML/CSS/JS` · `python-dotenv`
+View the repo
+<br>
+Wardrobe essentials
+<img src="https://img.shields.io/badge/Python-a8707c?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/HTML5-a8707c?style=for-the-badge&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-a8707c?style=for-the-badge&logo=javascript&logoColor=white"/>
+AI and retrieval
+<img src="https://img.shields.io/badge/LangChain-a8707c?style=for-the-badge"/> <img src="https://img.shields.io/badge/ChromaDB-a8707c?style=for-the-badge"/> <img src="https://img.shields.io/badge/Groq-a8707c?style=for-the-badge"/> <img src="https://img.shields.io/badge/OpenRouter-a8707c?style=for-the-badge"/>
+Backend and interfaces
+<img src="https://img.shields.io/badge/Flask-a8707c?style=for-the-badge&logo=flask&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-a8707c?style=for-the-badge&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/GraphQL-a8707c?style=for-the-badge&logo=graphql&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-a8707c?style=for-the-badge&logo=streamlit&logoColor=white"/>
+Data and deployment
+<img src="https://img.shields.io/badge/Redis-a8707c?style=for-the-badge&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-a8707c?style=for-the-badge&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Playwright-a8707c?style=for-the-badge"/> <img src="https://img.shields.io/badge/Git-a8707c?style=for-the-badge&logo=git&logoColor=white"/>
+<br>
+By the numbers
 <div align="center">
-
-*Learning consistently. Building thoughtfully. Growing every day.*
-
-**Thanks for visiting my profile.**
-
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kavishna-s&show_icons=true&hide_border=false&bg_color=1c1316&title_color=e8b4bc&text_color=ead2d5&icon_color=c98a95&border_color=4a3239" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavishna-s&layout=compact&bg_color=1c1316&title_color=e8b4bc&text_color=ead2d5&border_color=4a3239" alt="Top languages"/>
+</div>
+<br>
+Let's collaborate
+Open to projects, ideas and conversations about AI.
+GitHub · LinkedIn · Email
+<div align="center">
+✦ ✦ ✦
 </div>
